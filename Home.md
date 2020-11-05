@@ -8,4 +8,4 @@ Welcome to the AbandonedFacility wiki!
 
 [Areas](https://github.com/adrianggc/AbandonedFacility/wiki/Areas)
 
-[Bubble Diagram]()
+[Bubble Diagram](https://github.com/adrianggc/AbandonedFacility/wiki/Bubble-Diagram)
