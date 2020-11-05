@@ -5,3 +5,5 @@ Welcome to the AbandonedFacility wiki!
 [Theme](https://github.com/adrianggc/AbandonedFacility/wiki/Theme)
 
 [Enemies](https://github.com/adrianggc/AbandonedFacility/wiki/Enemies)
+
+[Areas}(https://github.com/adrianggc/AbandonedFacility/wiki/Areas)
