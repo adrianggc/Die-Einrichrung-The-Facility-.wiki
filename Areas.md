@@ -12,4 +12,4 @@ AREAS
 
 6.Offices - Encounters with ranged and melee enemies 
 
-7. Main Office - Boss Room/Final Room, encounters with all types of enemies in the map.
+7. Main Office - Boss Room/Final Room, encounters with all types of enemies on the map.
