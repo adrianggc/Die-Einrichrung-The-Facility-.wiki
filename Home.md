@@ -6,4 +6,6 @@ Welcome to the AbandonedFacility wiki!
 
 [Enemies](https://github.com/adrianggc/AbandonedFacility/wiki/Enemies)
 
-[Areas}(https://github.com/adrianggc/AbandonedFacility/wiki/Areas)
+[Areas](https://github.com/adrianggc/AbandonedFacility/wiki/Areas)
+
+[Bubble Diagram]()
