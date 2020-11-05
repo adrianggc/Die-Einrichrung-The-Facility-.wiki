@@ -1,3 +1,3 @@
 Welcome to the AbandonedFacility wiki!
 
-[Project Journal]
+[Process Journal](https://github.com/adrianggc/AbandonedFacility/wiki/Process-Journal)
