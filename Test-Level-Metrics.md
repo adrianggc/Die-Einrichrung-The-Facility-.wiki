@@ -4,7 +4,7 @@
 X:32u, Y:32u, Z:56u
 ### How many Quake units for your narrowest path you want to use?
 64u Tall, 48u Wide
-# How wide is the standard path?
+### How wide is the standard path?
 112u
 ### How wide are doorways?
 64u Wide
@@ -31,3 +31,7 @@ How long is a short hallway / small room?
 220u x 128u
 ### How long is a long hallway / big room?
 360u x 304u
+
+# Test Level Walkthrough
+
+[Video Walkthrough]()
