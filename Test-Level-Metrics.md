@@ -1,5 +1,5 @@
 # QUESTIONS: u = quake units
-# How many Quake units tall and wide is your player?
+##  How many Quake units tall and wide is your player?
 X:32u, Y:32u, Z:56u
 # How many Quake units for your narrowest path you want to use?
 64u Tall, 48u Wide
