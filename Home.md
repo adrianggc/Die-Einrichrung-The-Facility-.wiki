@@ -11,3 +11,5 @@ Welcome to the AbandonedFacility wiki!
 [Bubble Diagram](https://github.com/adrianggc/AbandonedFacility/wiki/Bubble-Diagram)
 
 [TopDowns](https://github.com/adrianggc/AbandonedFacility/wiki/TOPDOWNS)
+
+[Metrics and Test Level](https://github.com/adrianggc/AbandonedFacility/wiki/Test-Level-Metrics)
