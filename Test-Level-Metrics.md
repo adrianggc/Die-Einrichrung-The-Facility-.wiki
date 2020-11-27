@@ -34,4 +34,4 @@ How long is a short hallway / small room?
 
 # Test Level Walkthrough
 
-[Video Walkthrough]()
+[Video Walkthrough](https://youtu.be/9iWWIB6B0o4)
