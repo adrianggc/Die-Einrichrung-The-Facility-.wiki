@@ -7,4 +7,6 @@ After the floors, I started adding the wall and the gates
 After the wall and gates, I decided to go with different color wads in the prototype wads to make everything look different.
 ![Screenshot (107)](https://user-images.githubusercontent.com/57197914/100959516-1259e080-34e4-11eb-92bc-9b125f5c8e37.png)
 
-[VIDEO WAlKTHORUGH](https://youtu.be/Ln-Dbs5Q0w4)
+
+
+# [VIDEO WAlKTHROUGH](https://youtu.be/Ln-Dbs5Q0w4)
