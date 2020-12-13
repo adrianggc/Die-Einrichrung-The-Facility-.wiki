@@ -2,7 +2,12 @@ This is some of the feedback I got on the map, and I'm going to use this feedbac
 
 ## 12/12/2020 Playtest 1
 
-[PLAYTEST FORM RESULTS](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/files/5685472/Playtest.Form.pdf)
+
+
+
+
+
+[PLAYTEST FORM](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/files/5685472/Playtest.Form.pdf)
 
 
 ##Priority List:
