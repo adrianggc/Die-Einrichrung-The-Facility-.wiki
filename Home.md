@@ -18,4 +18,4 @@ Welcome to the AbandonedFacility wiki!
 
 [Gameplay](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/wiki/Gameplay)
 
-[Playtest Form](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/wiki/Playtest-Form/_edit)
+[Playtest Form](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/wiki/Playtest-Form)
