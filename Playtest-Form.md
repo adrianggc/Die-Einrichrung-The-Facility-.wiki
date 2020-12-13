@@ -2,10 +2,10 @@ This is some of the feedback I got on the map, and I'm going to use this feedbac
 
 ## 12/12/2020 Playtest 1
 
-
-
-
-
+![Screenshot (114)](https://user-images.githubusercontent.com/57197914/102024594-9e77cd80-3d58-11eb-8c32-6347bd4b83b4.png)
+![Screenshot (115)](https://user-images.githubusercontent.com/57197914/102024597-9fa8fa80-3d58-11eb-9b57-838d085ba0f6.png)
+![Screenshot (116)](https://user-images.githubusercontent.com/57197914/102024598-a0da2780-3d58-11eb-8120-276279e1ef4a.png)
+![Screenshot (117)](https://user-images.githubusercontent.com/57197914/102024602-a33c8180-3d58-11eb-9d83-bfffb587a4cb.png)
 
 [PLAYTEST FORM](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/files/5685472/Playtest.Form.pdf)
 
