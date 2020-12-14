@@ -12,7 +12,7 @@ Welcome to the AbandonedFacility wiki!
 
 [TopDowns](https://github.com/adrianggc/AbandonedFacility/wiki/TOPDOWNS)
 
-[Metrics and Test Level](https://github.com/adrianggc/AbandonedFacility/wiki/Test-Level-Metrics)
+[Metrics & Test Level](https://github.com/adrianggc/AbandonedFacility/wiki/Test-Level-Metrics)
 
 [GrayBox](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/wiki/GrayBox)
 
