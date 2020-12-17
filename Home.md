@@ -1,4 +1,4 @@
-Welcome to the AbandonedFacility wiki!
+Welcome to the Die Einrichtung wiki!
 
 [Process Journal](https://github.com/adrianggc/AbandonedFacility/wiki/Process-Journal)
 
@@ -21,3 +21,5 @@ Welcome to the AbandonedFacility wiki!
 [Playtest Form](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/wiki/Playtest-Form)
 
 [Lighting & Textures](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/wiki/Lighting-and-Textures)
+
+[Final Map Walkthrough](https://github.com/adrianggc/Die-Einrichrung-The-Facility-/wiki/Final-Map-Walkthrough-Video)
