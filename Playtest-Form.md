@@ -15,3 +15,6 @@ This is some of the feedback I got on the map, and I'm going to use this feedbac
 - Fix architectural bugs on the map.
 - Add textures and lighting.
 - Playtest the map to see if there are any remaining bugs or glitches.
+
+
+## 12/17/2020 Playtest 2
