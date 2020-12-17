@@ -18,3 +18,9 @@ This is some of the feedback I got on the map, and I'm going to use this feedbac
 
 
 ## 12/17/2020 Playtest 2
+![Screenshot (125)](https://user-images.githubusercontent.com/57197914/102547049-34c03200-407e-11eb-90b1-b53893dae652.png)
+![Screenshot (126)](https://user-images.githubusercontent.com/57197914/102547053-3558c880-407e-11eb-973d-9fdfbbcd53c3.png)
+![Screenshot (127)](https://user-images.githubusercontent.com/57197914/102547057-37228c00-407e-11eb-8503-2bba4f018622.png)
+
+This is the data visualization between both of the playtest sessions, on top is the second playtest with better results and on the bottom is the second one  with not that bad but not as good of results. 
+![Screenshot (124)](https://user-images.githubusercontent.com/57197914/102547061-37bb2280-407e-11eb-948d-7331d1ad8434.png)
